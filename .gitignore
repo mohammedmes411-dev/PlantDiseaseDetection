@@ -221,3 +221,25 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+# === Données : trop lourdes pour GitHub (restent sur Drive/Kaggle) ===
+dataset/
+*.zip
+
+# === Modèles entraînés (on verra plus tard comment les partager) ===
+models/*.keras
+models/*.h5
+
+# === SECRETS : ne jamais publier ===
+kaggle.json
+.env
+
+# === Python / Jupyter ===
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+venv/
+.venv/
+
+# === Système ===
+.DS_Store
+Thumbs.db
