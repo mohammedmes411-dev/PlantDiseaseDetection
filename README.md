@@ -20,7 +20,7 @@ app/         → application Streamlit
 
 ## 📈 Progression
 - - [x] Étape 1 — Téléchargement et vérification du dataset
-- [ ] Étape 2 — Exploration des données (EDA)
+- [x] Étape 2 — Exploration des données (EDA)
 - [ ] Étape 3 — Split train/validation/test et prétraitement
 - [ ] Étape 5 — Custom CNN
 - [ ] Étape 6 — MobileNetV2
