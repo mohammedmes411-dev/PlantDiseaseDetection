@@ -1,0 +1,20 @@
+{
+  "modele": "MobileNetV2",
+  "epochs_phase1": 15,
+  "epochs_phase2": 20,
+  "meilleure_epoch": 35,
+  "meilleure_val_loss": 0.21079932153224945,
+  "meilleure_val_accuracy": 0.9298869371414185,
+  "temps_entrainement_min": 25.5,
+  "nb_parametres": 2277199,
+  "img_size": [
+    224,
+    224
+  ],
+  "batch_size": 32,
+  "lr_phase1": 0.001,
+  "lr_phase2": 1e-05,
+  "fine_tune_at": 100,
+  "taille_fichier_mo": 24.8,
+  "tensorflow": "2.21.0"
+}
