@@ -1,0 +1,17 @@
+{
+  "modele": "Custom CNN v2",
+  "epochs_effectuees": 18,
+  "meilleure_epoch": 10,
+  "meilleure_val_loss": 0.9007673859596252,
+  "meilleure_val_accuracy": 0.7602584958076477,
+  "temps_entrainement_min": 20.8,
+  "nb_parametres": 424687,
+  "img_size": [
+    224,
+    224
+  ],
+  "batch_size": 32,
+  "learning_rate_initial": 0.0005,
+  "bn_momentum": 0.9,
+  "tensorflow": "2.22.0"
+}
