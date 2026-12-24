@@ -23,7 +23,7 @@ app/         → application Streamlit
 - [x] Étape 2 — Exploration des données (EDA)
 - [x] Étape 3 — Split train/validation/test et prétraitement
 - [x] Étape 5 — Custom CNN
-- [ ] Étape 6 — MobileNetV2
+- [x] Étape 6 — MobileNetV2
 - [ ] Étape 7 — EfficientNetB2
 - [ ] Étape 8 — Évaluation et comparaison
 - [ ] Étape 9 — Application Streamlit

@@ -1,0 +1,21 @@
+{
+  "modele": "EfficientNetB2",
+  "epochs_phase1": 10,
+  "epochs_phase2": 30,
+  "meilleure_epoch": 40,
+  "meilleure_val_loss": 0.06684397161006927,
+  "meilleure_val_accuracy": 0.9789983630180359,
+  "temps_entrainement_min": 70.8,
+  "nb_parametres": 7789704,
+  "img_size": [
+    260,
+    260
+  ],
+  "batch_size": 32,
+  "lr_phase1": 0.001,
+  "lr_phase2": 1e-05,
+  "fine_tune_from": "block6a",
+  "batchnorm_gelees": true,
+  "taille_fichier_mo": 82.5,
+  "tensorflow": "2.21.0"
+}
